@@ -1,41 +1,55 @@
-# Duel — funniest "I'm not a robot" proof
+# Duel v2 — not-a-robot proof
 
-Rubric (judge order): single-sentence proof of humanness 40, sharp/funny
-35, specific human flaw or detail 15, word economy inside the limit 10.
-Gate: 1-250 chars, at most 25 words, exactly one sentence. No stock
-captcha joke; the twist must land last.
+Gate: 1-250 characters, at most 25 words, exactly one sentence.
+Incumbent (R1 #206/2585): the wet-sock line below. A replacement is
+only allowed if the duel winner beats it by at least 1.5 points.
 
-## Candidates
+Rubric, 5 points each, 25 total:
+A = specific human proof / bodily flaw, B = twist in the final clause,
+C = odd-precise number or named detail, D = deadpan delivery,
+E = not a captcha joke.
 
-| # | Mechanism | Candidate | Words | Score |
-|---|-----------|-----------|-------|-------|
-| 1 | Repeated mistake to confirm | I found the only wet spot on the kitchen floor with my sock, then stepped in it again to confirm. | 20 | 93 |
-| 2 | Politeness to furniture | At 2:13 in the morning I apologized to a chair I bumped into, then blamed it for standing there. | 20 | 87 |
-| 3 | Odd-precision procrastination | I set alarms for 6:47 and 6:53 because choosing 6:50 felt like committing to a personality. | 17 | 85 |
-| 4 | Reheated-coffee inefficiency | I reheated the same coffee three times today and still drank it cold while looking for my phone in my hand. | 21 | 80 |
-| 5 | Social rehearsal collapse | I rehearse ordering coffee in the queue, then panic and order whatever the person ahead of me said. | 19 | 82 |
-| 6 | Selective memory | I know my childhood phone number by heart but need three tries to remember why I opened the fridge. | 20 | 78 |
-| 7 | Inbox self-sabotage | I have 214 unread emails and just marked one as unread so I would remember to ignore it properly. | 20 | 83 |
-| 8 | Film-choice paralysis | I spent eleven minutes choosing a film, then watched the trailer and went to bed. | 15 | 76 |
-| 9 | Clothes-chair limbo | I keep a chair covered in clothes that are neither clean nor dirty, only emotionally unavailable. | 17 | 81 |
-| 10 | Selective hearing | I can hear my name whispered across a party but not a request to buy milk from the next room. | 21 | 74 |
-| 11 | Planner recursion | I bought a planner to fix my life and now use it to remember where I left the planner. | 20 | 72 |
-| 12 | Sock as sensor, no repeat | My greatest skill is finding the one wet spot on the counter with my sock. | 15 | 79 |
+| # | Mechanism | Line | A | B | C | D | E | Total |
+|---|-----------|------|---|---|---|---|---|-------|
+| 0 | incumbent: repeat to confirm | I found the only wet spot on the kitchen floor with my sock, then stepped in it again to confirm. | 4.0 | 4.0 | 1.0 | 4.5 | 5.0 | 18.5 |
+| 1 | repeat injury | I bit the inside of my cheek yesterday and have now bitten the exact same swollen spot four more times. | 4.5 | 3.0 | 4.0 | 4.5 | 5.0 | 21.0 |
+| 2 | phantom step | After eleven years in this house, my foot still reaches for one extra stair at the top that has never existed. | 4.5 | 4.0 | 4.0 | 3.5 | 5.0 | 21.0 |
+| 3 | social cover-up | I waved back at a stranger, realized she was waving behind me, and turned it into fixing my hair for nine full seconds. | 3.5 | 4.0 | 4.0 | 4.5 | 5.0 | 21.0 |
+| 4 | bodily betrayal | I felt a sneeze coming for six seconds, prepared my whole face for it, and then it simply left without me. | 4.0 | 4.0 | 3.0 | 4.5 | 5.0 | 20.5 |
+| 5 | hope recheck | I checked the fridge, closed it, then reopened it four minutes later in case something better had moved in. | 2.5 | 4.0 | 3.5 | 4.5 | 5.0 | 19.5 |
+| 6 | tech flip | I flipped the USB plug three times to insert it the way it was facing the first time. | 2.0 | 3.5 | 3.5 | 4.0 | 5.0 | 18.0 |
+| 7 | object in hand | I searched my pockets for my phone while using its flashlight to see into my pockets. | 2.5 | 4.0 | 1.0 | 4.5 | 5.0 | 17.0 |
+| 8 | sign defiance | I pulled a door marked push, read the sign out loud, and pulled it once more just to be thorough. | 3.5 | 3.5 | 2.0 | 4.5 | 5.0 | 18.5 |
+| 9 | sunk cost | I reheated my coffee three times this morning and drank it cold anyway out of respect for the effort. | 2.5 | 4.0 | 3.5 | 4.5 | 5.0 | 19.5 |
+| 10 | symmetry compulsion | I rubbed my left eye with the hand that had just chopped a jalapeno, then rubbed the right one too for balance. | 5.0 | 4.5 | 2.5 | 4.5 | 5.0 | 21.5 |
+| 11 | blame the object | I have stubbed my toe on the same coffee table eleven times and still blame it for moving. | 4.5 | 4.0 | 4.0 | 4.5 | 5.0 | 22.0 |
+| 12 | premeditated snooze | I set three alarms so I could ignore the first two with a clear conscience. | 1.5 | 4.0 | 3.5 | 4.5 | 5.0 | 18.5 |
 
-## Head-to-head (top three)
+## Why the incumbent is beatable
 
-- #1 vs #2: #2 is charming, but apologizing to furniture is a familiar
-  meme shape. #1 adds a second, voluntary act — stepping in again — which
-  is the irrational part no efficient system would perform, and "confirm"
-  lands the twist in the final word. #1 wins on proof and freshness.
-- #1 vs #3: #3 has the odd-precision detail judges like, but it proves
-  indecision rather than a bodily human flaw, and its twist is softer.
-  #1 is instantly visual. #1 wins.
-- #2 vs #3: #2's scene beats #3's abstraction; #2 takes second place.
+The wet-sock line is vivid and deadpan, but it carries no number and
+no named detail at all (C = 1.0), and "again to confirm" is the most
+predictable second beat available: the reader sees it coming halfway
+through the sentence. Its R1 placing (#206/2585) proves it is decent,
+not that it is safe.
 
-## Winner
+## Pairwise duel of the top three
 
-#1. One sentence, 20 words. The proof is behavioral: a human finds the
-wet spot the worst possible way, then repeats the mistake on purpose to
-be sure. Specific (kitchen floor, sock), twist last ("to confirm"),
-nothing after the punchline.
+- Blame the object (22.0) vs symmetry compulsion (21.5): the jalapeno
+  line has the biggest single laugh, but deliberately rubbing the
+  second eye reads contrived as proof, and its only precision is
+  left/right. The coffee-table line is believable every time it is
+  read, and "eleven times" plus a final-word twist ("moving") hits
+  every rubric dimension at once.
+- Blame the object (22.0) vs phantom step (21.0): the stair line is
+  charming but wistful rather than funny, and its setup spends eleven
+  words before the flaw appears. The toe line lands the flaw in word
+  five and saves its delusion for the last word.
+
+## Verdict
+
+REPLACE. Winner 22.0 vs incumbent 18.5, a margin of +3.5, above the
++1.5 replacement threshold. The winning line is 18 words, one
+sentence, and its proof is a specific bodily flaw compounded by
+eleven repetitions and a refusal to blame the only moving part in
+the story that cannot move.
